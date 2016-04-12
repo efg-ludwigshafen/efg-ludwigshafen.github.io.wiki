@@ -33,7 +33,7 @@ Write your body copy in the yml files in `./data` (see [Development](Development
 
 ### images
 
-All images are placed in `./assets/img`. Statically "linked" images are called like the directive that links to them (e.g. the `nextpreview` directive uses a `nextpreview.jpg` as background image &ndash; replace that with a picture of your choice and you're done). The logo currently is `claim.svg`. If you can't provide your logo as svg, you'll have to dive into `./src/common/headerlogo/efg.headerlogo.tpl.html` and change the path (then you have to re-compile with `npm run build`).
+All images are placed in `./assets/img`. Statically "linked" images are called like the directive that links to them (e.g. the `nextpreview` directive uses a `nextpreview.jpg` as background image &ndash; replace that with a picture of your choice and you're done). The logo currently is `claim.svg`. If you can't provide your logo as svg, you'll have to dive into `./src/js/common/headerlogo/efg.headerlogo.tpl.html` and change the path (then you have to re-compile with `npm run build`).
 
 ### styles
 
